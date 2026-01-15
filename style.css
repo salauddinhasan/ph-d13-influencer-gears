@@ -30,8 +30,7 @@
 
  /* header section */
  .header-section {
-    padding: 15px 5px 10px 0px;
-    background-color: var(--footer-text);
+    padding: 30px 5px 10px 0px;
  }
  .navbar {
     display: flex;
@@ -80,13 +79,60 @@
  
 }
 
+/* hero-section */
+.hero-section {
+   padding: 100px 5px;
+}
+.hero-wrapper {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   gap: 30px;
+}
+.hero-content{
+   max-width: 600px;
+}
+.hero-content h1 {
+   font-size: 3.3rem;
+   font-weight: bold;
+   line-height: 70px;
+   color: var(--text-primary);
+   padding: 10px 10px 20px 0px;
+}
+.hero-content p {
+   font-size: 1rem;
+   font-weight: 500;
+   color: var(--text-primary);
+   padding:10px 10px 50px 0px;
+}
 
+.primary-btn {
+   padding: 12px 40px;
+   margin-top: 500px;
+   background-color: var(--brand-primary);
+   border: none;
+   border-radius: 20px;
+   color: var(--footer-text);
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+   
+}
+ .hero-image  img{
+   width: 100%;
+   background-image: url(images/Circle\ design.svg);
+   background-repeat: no-repeat;
+   background-size: cover;
+ }
 
  /* responsive all method  */
  @media screen and (min-width:577px) {
    .menu-bar {
       display: none;
    }
+    .hero-content {
+    text-align: left;
+  }
  }
  
  /* responsive mobile */
@@ -105,8 +151,21 @@
    display: inline-block;
    margin: 0px;
  }
+ 
+.hero-wrapper {
+   display: flex;
+   flex-direction: column-reverse;
+ }
+ 
+ .hero-content h1 {
+   font-size: 1.5rem;
+   line-height: 40px;
+ }
+ .hero-content {
+   text-align: center;
  }
 
+ }
  /* laptop */
 
  @media (min-width: 578px) and (max-width:768px) {
@@ -127,8 +186,12 @@
    }
    .nav-menu li a {
     font-size: 14px;
-   
  }
+ .hero-content h1 {
+   font-size: 2rem;
+   line-height: 50px;
+ }
+
  
  }
 
