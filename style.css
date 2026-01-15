@@ -107,17 +107,22 @@
 }
 
 .primary-btn {
-   padding: 12px 40px;
-   margin-top: 500px;
-   background-color: var(--brand-primary);
-   border: none;
-   border-radius: 20px;
-   color: var(--footer-text);
+   display: inline-block;
+  padding: 12px 35px;
+  background-color: var(--brand-primary);
+  border: none;
+  border-radius: 25px;
+  color: var(--footer-text);
   text-decoration: none;
   font-size: 1rem;
   font-weight: bold;
-   
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
+
+.primary-btn:hover {
+  transform: translateY(-3px);
+}
+
  .hero-image  img{
    width: 100%;
    background-image: url(images/Circle\ design.svg);
@@ -144,6 +149,73 @@
    display: flex;
    margin: 0 auto;
  }
+
+ /* popular-section */
+ .popular-section {
+   padding: 60px 0px;
+   
+ }
+ .popular-title {
+   font-size: 2rem;
+   text-align: center;
+   padding:50px 0px;
+   color: var(--text-primary);
+ }
+ .popular-cards {
+   display: grid; 
+   grid-template-columns: repeat(3, 1fr);
+   gap: 30px;
+ }
+  /* .popular-cards {
+   display: flex;
+   justify-content: space-evenly;
+   flex-wrap: wrap;
+   gap: 20px;
+   max-width: 400px;
+   margin: 0 auto;
+   
+  } */
+ .popular-item{
+    
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+   border-radius: 8px;
+   margin-top: 30px auto;
+ }
+ .popular-item img {
+   max-width:400px;
+   width: 100%;
+ }
+
+ .card-content h3 {
+   font-size:2.5rem ;
+   color: var(--text-card);
+   font-weight: bold;
+ }
+ .card-content h4 {
+   font-size: 1.5rem;
+   line-height: 40px;
+   color: var(--text-black);
+ }
+ .card-content p {
+   max-width: 190px;
+   color: var(--text-muted);
+   font-size: 13px;
+   font-weight: 600;
+   line-height: 20px;
+   padding: 15px 0px;
+ }
+.rating {
+   color: var(--brand-primary);
+ }
+ #rating-not {
+   color: var(--tex-secondary);
+ }
+
+ .popular-item:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
 
  /* responsive all method  */
  @media screen and (min-width:577px) {
@@ -195,7 +267,19 @@
    gap: 10px;
    width: 60px;
   }
-
+ .popular-cards {
+   display: grid;
+   grid-template-columns: repeat(1, 1fr);
+ }
+ .card-content h3 {
+   font-size: 2rem;
+ }
+ .popular-title {
+   font-size: 1.5rem;
+ }
+ .card-content p {
+   max-width: 188px;
+ }
  }
  /* laptop */
 
@@ -231,7 +315,10 @@
    padding: 5px;
    gap: 10px;
   }
-
+ .popular-cards {
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+ }
  
  }
 
