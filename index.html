@@ -21,27 +21,33 @@
 </head>
 <body>
     <header class="header-section">
-        <nav class="navbar container">
-            <a href="#" class="logo">Influencer products</a>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Products</a></li>
-                <li><a href="#">Sign up</a></li>
-                <li><a href="#">Log In</a></li>
+        <div class="container">
+            <nav class="navbar">
+                <button class="menu-bar" aria-label="Open menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
 
-                <li>
-                    <a href="#" aria-label="search">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="#" aria-label="cart">
-                        <i class="fa-solid fa-cart-shopping"></i>
-                    </a>
-                </li>
+                <a class="logo" href="/">Influencer products</a>
 
-            </ul>
-        </nav>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="/">Home</a></li>
+                    <li class="nav-item"><a href="/">Products</a></li>
+                    <li class="nav-item"><a href="/">Sign up</a></li>
+                    <li class="nav-item"><a href="/">Log In</a></li>
+                    <li class="nav-item">
+                        <a href="/" id="search-icon" aria-label="search">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item" id="cart-icon">
+                        <a href="/" aria-label="cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </nav>
+        </div>
     </header>
 </body>
 </html>

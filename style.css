@@ -1,6 +1,6 @@
  *{
     margin: 0;
-    border: 0;
+    padding: 0;
     box-sizing: border-box;
  }
 
@@ -11,8 +11,10 @@
  .container {
     max-width: 1440px;
     margin: 0 auto;
+    padding: 0 20px;
  }
 
+ 
   /* website color */
   :root {
   --text-primary: #3A3A3A;
@@ -29,45 +31,112 @@
  /* header section */
  .header-section {
     padding: 15px 5px 10px 0px;
-    background-color:#FFFFFF;
+    background-color: var(--footer-text);
  }
  .navbar {
     display: flex;
     justify-content: space-between;
-    padding: 20px;
+   align-items: center;
+   position: relative;
+ }
+
+ .menu-bar {
+   font-size: 1.5rem;
+    background: none;
+    cursor: pointer;
+    border: none;
  }
  .logo {
     font-size: 1.8rem;
     font-weight: bold;
-    color: #3A3A3A;
+    color: var(--text-primary);
     text-decoration: none;
  }
 
- .navbar ul {
+.nav-menu {
      display: flex;
      gap: 20px;
      align-items: center;
  }
- .navbar li {
+ .nav-menu li {
     list-style: none;
+    margin-bottom: 10px;
  }
- .navbar li a {
+ .nav-menu li a {
     text-decoration: none;
-    color: #3A3A3A;
+    color:var(--text-primary);
     font-size: 1.1rem;
     font-weight: 500;     
  }
  
+.nav-menu li a:hover {
+   color: var(--brand-primary);
+}
+#search-icon {
+   font-size: 1.5rem;
+}
+#cart-icon a{
+   font-size: 1.5rem;
+ 
+}
 
- /* responsive mobile  */
- @media screen and (max-width:576px) {
-   .navbar {
-     flex-direction: column;
-     padding: 15px;
+
+
+ /* responsive all method  */
+ @media screen and (min-width:577px) {
+   .menu-bar {
+      display: none;
+   }
  }
- .navbar ul {
-   display: grid;
-   grid-template-columns: repeat(3, 1fr);
+ 
+ /* responsive mobile */
+ @media (max-width: 576px) { 
+   .navbar {
+      justify-content: space-between;
+       
+   }
+   .logo {
+      font-size: 1.3rem;
+   }
+   .nav-menu .nav-item {
+      display: none;
+   }
+ #cart-icon {
+   display: inline-block;
+   margin: 0px;
+ }
+ }
+
+ /* laptop */
+
+ @media (min-width: 578px) and (max-width:768px) {
+ 
+   .logo {
+      font-size: 1.3rem;
+   }
+   .nav-menu {
+      display:flex;
+      position: static;
+      flex-direction: row;
+      box-sizing: none;
+      width: auto;
+      padding: 0;
+   }
+   .nav-menu li {
+      margin-bottom: 0;
+   }
+   .nav-menu li a {
+    font-size: 14px;
    
  }
+ 
  }
+
+ /* responsive */
+
+@media screen and (min-width: 768px) and (max-width: 924px) {
+ 
+   .nav-menu {
+      gap: 20px;
+   }
+}
