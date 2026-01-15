@@ -123,6 +123,26 @@
    background-image: url(images/Circle\ design.svg);
    background-repeat: no-repeat;
    background-size: cover;
+ } 
+
+/* spencer section */
+ .spencer-section {
+   padding: 50px 0px;
+ }
+ .spencer-wrapper {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 20px;
+   justify-content: space-between;
+   margin: 0 auto;
+   padding: 20px 3px;
+   align-items: center;
+ }
+ 
+ .spencer-wrapper img {
+   padding: 10px 30px;
+   display: flex;
+   margin: 0 auto;
  }
 
  /* responsive all method  */
@@ -130,9 +150,10 @@
    .menu-bar {
       display: none;
    }
-    .hero-content {
+   .hero-content {
     text-align: left;
   }
+
  }
  
  /* responsive mobile */
@@ -164,6 +185,16 @@
  .hero-content {
    text-align: center;
  }
+  .spencer-wrapper {
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+  }
+
+.spencer-wrapper img {
+   padding: 5px;
+   gap: 10px;
+   width: 60px;
+  }
 
  }
  /* laptop */
@@ -191,6 +222,15 @@
    font-size: 2rem;
    line-height: 50px;
  }
+  .spencer-wrapper {
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+  }
+
+  .spencer-wrapper img {
+   padding: 5px;
+   gap: 10px;
+  }
 
  
  }
