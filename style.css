@@ -209,7 +209,7 @@
 .rating {
    color: var(--brand-primary);
  }
- #rating-not {
+ .rating-not {
    color: var(--tex-secondary);
  }
 
